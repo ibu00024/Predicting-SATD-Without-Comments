@@ -1,0 +1,95 @@
+--- SILENT (CodeBERT) (320 instances) ---
+
+Top 20 Frequent Words in Source Code:
+  new: 460
+  null: 459
+  return: 438
+  string: 376
+  todo: 294
+  else: 293
+  object: 257
+  class: 242
+  public: 210
+  runtime: 206
+  type: 196
+  log: 194
+  int: 173
+  context: 170
+  collection: 162
+  final: 159
+  instanceof: 153
+  void: 153
+  throw: 149
+  boolean: 143
+
+Top 20 Frequent Words in SATD Comments:
+  todo: 342
+  fixme: 83
+  use: 28
+  check: 20
+  need: 19
+  method: 18
+  error: 16
+  really: 16
+  better: 15
+  hack: 15
+  make: 14
+  one: 14
+  sss: 13
+  mri: 12
+  support: 12
+  xxx: 12
+  code: 11
+  implement: 11
+  methods: 11
+  tfm: 11
+
+========================================
+
+--- Random Forest (106 instances) ---
+
+Top 20 Frequent Words in Source Code:
+  new: 180
+  null: 168
+  string: 159
+  return: 142
+  name: 99
+  todo: 99
+  else: 90
+  int: 83
+  result: 79
+  runtime: 77
+  case: 67
+  class: 64
+  path: 60
+  log: 57
+  node: 57
+  public: 57
+  throw: 54
+  context: 52
+  void: 52
+  size: 50
+
+Top 20 Frequent Words in SATD Comments:
+  todo: 115
+  fixme: 34
+  check: 11
+  need: 11
+  model: 9
+  method: 8
+  add: 7
+  generated: 7
+  get: 7
+  use: 7
+  tfm: 6
+  auto: 5
+  belongs: 5
+  bindable: 5
+  block: 5
+  class: 5
+  code: 5
+  fact: 5
+  runtime: 5
+  stub: 5
+
+========================================

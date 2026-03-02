@@ -1,0 +1,17 @@
+services:
+  satd-model:
+    build: .
+    volumes:
+      - ./dataset:/app/dataset
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: bash
+    tty: true
+    stdin_open: true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
