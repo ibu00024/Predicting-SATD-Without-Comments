@@ -34,10 +34,10 @@ def main():
     
     for text in v.set_labels:
         if text:
-            text.set_fontsize(24)
+            text.set_fontsize(32)
     for text in v.subset_labels:
         if text:
-            text.set_fontsize(20)
+            text.set_fontsize(32)
 
     plt.title("Venn Diagram of Correctly Predicted Instances", fontsize=28)
     

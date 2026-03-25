@@ -1,4 +1,4 @@
-# Replication Package for "Learning the Ropes of Technical Debt: Predicting Self-Admitted TD Without Comments"
+# Replication Package for "SILENT: Predicting Self-Admitted Technical Debt Without Comments Using Source Code Semantics"
 
 This repository provides the replication package for our study, enabling researchers to reproduce our analysis of identifying Self-Admitted Technical Debt (SATD) directly from source code when comments are unavailable.
 

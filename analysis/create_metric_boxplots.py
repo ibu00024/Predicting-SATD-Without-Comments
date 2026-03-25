@@ -71,9 +71,9 @@ def main():
     print("Loading unique predictions...")
     unique_preds = load_unique_predictions(unique_preds_path)
     
-    models = ['codebert_only', 'rf_only', 'gpt_only']
-    model_labels = ['SILENT', 'Random Forest', 'GPT-5.1']
-    colors = ['lightblue', 'lightpink', 'lightgreen']
+    models = ['gpt_only', 'rf_only', 'codebert_only']
+    model_labels = ['GPT-5.1', 'Random Forest', 'SILENT']
+    colors = ['lightgreen', 'lightblue', 'lightpink']
     
     plot_data = {metric: [] for metric in metrics_to_plot}
     
